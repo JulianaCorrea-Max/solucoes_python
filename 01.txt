@@ -1,0 +1,23 @@
+INÍCIO
+  |
+  V
+  LER idade (em anos)
+  |
+  V
+  DEFINIR CONSTANTES:
+    SEGUNDOS_POR_MINUTO = 60
+    MINUTOS_POR_HORA = 60
+    HORAS_POR_DIA = 24
+    DIAS_POR_ANO = 365.25
+  |
+  V
+  CALCULAR segundos_de_vida = idade * DIAS_POR_ANO * HORAS_POR_DIA * MINUTOS_POR_HORA * SEGUNDOS_POR_MINUTO
+  |
+  V
+  CALCULAR batimentos_totais = segundos_de_vida * 1 (assumindo 1 batimento por segundo)
+  |
+  V
+  ESCREVER "O coração de uma pessoa de [idade] anos baterá aproximadamente [batimentos_totais] vezes."
+  |
+  V
+FIM
